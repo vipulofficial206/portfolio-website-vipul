@@ -27,8 +27,8 @@ export default function Hero() {
         
         <p className="max-w-2xl text-xs sm:text-sm md:text-lg text-white/70 mb-8 leading-relaxed font-mono">
           <span className="text-cyan-500">{'>'}</span> Initializing developer profile... <br/>
-          <span className="text-cyan-500">{'>'}</span> Loading skills: React, TypeScript, MERN, WebGL... <br/>
-          <span className="text-cyan-500">{'>'}</span> Status: Ready to build scalable and interactive web applications.
+          <span className="text-cyan-500">{'>'}</span> Loading skills: React, TypeScript, Java (Spring Boot), MERN, Python, TensorFlow, LLMs... <br/>
+          <span className="text-cyan-500">{'>'}</span> Status: Ready to build scalable full-stack apps and intelligent AI systems.
         </p>
         
         <div className="flex flex-wrap gap-3 sm:gap-4 mb-6">

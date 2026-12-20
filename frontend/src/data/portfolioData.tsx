@@ -22,6 +22,16 @@ export const PROJECTS = [
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800"
   },
   {
+    title: "SonicSense AI",
+    subtitle: "Music Genre Classification",
+    description: "A deep learning music genre classification system and interactive Streamlit web application. It classifies audio tracks across 10 genres by segmenting 30-second tracks into 3-second clips, extracting 26 acoustic features per segment with Librosa, and applying mean-probability consensus inference.",
+    tags: ["TensorFlow", "Librosa", "Streamlit", "Audio AI"],
+    github: "https://github.com/vipulofficial206/music-generator",
+    live: null,
+    icon: <Cpu className="w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=800"
+  },
+  {
     title: "Brain Doctor",
     subtitle: "AI MRI Classification & RAG",
     description: "A FastAPI-based backend for brain MRI tumor classification and medical information retrieval using a Keras deep learning model and a FAISS vector store powered by Google Gemini embeddings.",

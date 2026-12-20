@@ -214,10 +214,10 @@ export const PROJECTS = [
 ];
 
 export const SKILLS = [
-  { category: "Frontend", items: ["React.js", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "HTML5/CSS3"] },
-  { category: "ML & Deep Learning", items: ["TensorFlow", "PyTorch", "Scikit-learn", "Computer Vision", "Gemini APIs and Integrations", "FastAPI"] },
-  { category: "Backend & DB", items: ["Node.js", "Express.js", "REST APIs", "MongoDB", "SQL"] },
-  { category: "Tools & Others", items: ["Three.js", "Git/GitHub", "Axios", "JWT Auth", "DevOps Basics"] }
+  { category: "Frontend", items: ["React.js", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "Vite", "HTML5/CSS3"] },
+  { category: "ML & Deep Learning", items: ["Python", "TensorFlow / Keras", "PyTorch", "Scikit-learn", "Computer Vision (CNN / Edge AI)", "FAISS & RAG", "LLMs & Gemini API", "FastAPI"] },
+  { category: "Backend & DB", items: ["Java 21", "Spring Boot 3", "Spring Security", "Node.js", "Express.js", "WebSockets / Socket.io", "WebRTC", "REST APIs", "MongoDB", "MySQL / SQL"] },
+  { category: "Tools & Others", items: ["Three.js", "Git / GitHub", "JWT & BCrypt", "Axios", "Recharts", "DevOps Basics"] }
 ];
 
 export const CERTIFICATIONS = [

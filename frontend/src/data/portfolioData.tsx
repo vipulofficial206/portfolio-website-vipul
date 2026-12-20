@@ -117,7 +117,7 @@ export const PROJECTS = [
     description: "A modern, responsive developer portfolio website built with React, showcasing my skills, projects, and contact info. It includes smooth animations and interactive UI to provide a great visitor experience.",
     tags: ["React", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/vipulofficial206/portfolio-website-vipul",
-    live: "https://portfolio-website-vipul.vercel.app/",
+    live: null,
     icon: <Layout className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800"
   },
@@ -137,7 +137,7 @@ export const PROJECTS = [
     description: "A comprehensive, real-time Virtual Classroom solution designed for seamless teacher-student interaction. This platform features live classes with WebRTC video, real-time attendance via QR codes, an interactive quiz system, automated analytics, and a robust notification engine.",
     tags: ["WebRTC", "React", "Node.js", "Socket.io"],
     github: "https://github.com/vipulofficial206/virtual_classroom",
-    live: "https://virtual-classroom-pied.vercel.app",
+    live: null,
     icon: <Layout className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800"
   },
@@ -167,7 +167,7 @@ export const PROJECTS = [
     description: "Ohm’s Law Circuit Builder is an interactive web application that allows users to construct simple electrical circuits and understand the relationship between voltage, current, and resistance. The system dynamically calculates circuit values using Ohm’s Law and provides real-time visualization.",
     tags: ["React", "Three.js", "TypeScript", "WebGL"],
     github: "https://github.com/vipulofficial206/Ohm-s-Law-Circuit-Builder",
-    live: "https://ohm-s-law-circuit-builder.vercel.app",
+    live: null,
     icon: <Cpu className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
   },
@@ -197,7 +197,7 @@ export const PROJECTS = [
     description: "Food Delivery App built using React provides users with a seamless interface to browse through restaurants, view menus, add items to the cart, and place orders. The app focuses on a user-friendly UI/UX with smooth navigation and responsiveness.",
     tags: ["React.js", "JavaScript", "Tailwind CSS"],
     github: "https://github.com/vipulofficial206/EAT-IT-Frontend",
-    live: "https://eat-it-frontend.vercel.app",
+    live: null,
     icon: <Layout className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
   },
@@ -207,7 +207,7 @@ export const PROJECTS = [
     description: "A responsive React + TypeScript web app that analyzes any GitHub profile. View user stats, explore repositories, and visualize daily commits — beautifully styled with ShadCN UI and powered by GitHub’s public API.",
     tags: ["GitHub API", "React", "Recharts", "Tailwind"],
     github: "https://github.com/vipulofficial206/GitHubProfileAnalyzer",
-    live: "https://git-hubprofile-analyzer.vercel.app/",
+    live: null,
     icon: <Github className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&q=80&w=800"
   },
@@ -217,7 +217,7 @@ export const PROJECTS = [
     description: "A QR generator website which works on both laptop and mobile and easy to use with some cool animations and working module a download option to download the QR within seconds.",
     tags: ["React", "QR Code API", "JavaScript"],
     github: "https://github.com/vipulofficial206/QRGenerator",
-    live: "https://vipulofficial206.github.io/QRGenerator/",
+    live: null,
     icon: <Code2 className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1533460004989-cef01064af7e?auto=format&fit=crop&q=80&w=800"
   }

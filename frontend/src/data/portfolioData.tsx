@@ -4,8 +4,8 @@ export const PROJECTS = [
   {
     title: "The Blueprint Squad",
     subtitle: "Real-World Client Project",
-    description: "A professional web application built according to specific local client requirements. Ordered by the client and deployed on Vercel to establish their online digital presence.",
-    tags: ["Freelance", "Client Project", "Vercel"],
+    description: "A professional web application built according to specific local client requirements. Ordered by the client and deployed to establish their online digital presence.",
+    tags: ["Freelance", "Client Project", "Web App"],
     github: null,
     live: "https://www.theblueprintsquade.online/",
     icon: <Layout className="w-6 h-6" />,

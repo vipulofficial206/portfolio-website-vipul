@@ -112,16 +112,6 @@ export const PROJECTS = [
     image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800"
   },
   {
-    title: "Portfolio Website",
-    subtitle: "Modern Developer Portfolio",
-    description: "A modern, responsive developer portfolio website built with React, showcasing my skills, projects, and contact info. It includes smooth animations and interactive UI to provide a great visitor experience.",
-    tags: ["React", "TypeScript", "Tailwind CSS"],
-    github: "https://github.com/vipulofficial206/portfolio-website-vipul",
-    live: null,
-    icon: <Layout className="w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800"
-  },
-  {
     title: "Plant Analysis",
     subtitle: "AI-Based Soil Intelligence",
     description: "Krishi Saathi AI is a comprehensive, AI-Based Soil Intelligence System designed to help farmers make data-driven decisions. By analyzing real-world soil test reports, local agro-climatic conditions, and environmental metrics, the system recommends the most suitable crops.",

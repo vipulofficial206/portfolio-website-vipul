@@ -22,6 +22,56 @@ export const PROJECTS = [
     image: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&q=80&w=800"
   },
   {
+    title: "Brain Doctor",
+    subtitle: "AI MRI Classification & RAG",
+    description: "A FastAPI-based backend for brain MRI tumor classification and medical information retrieval using a Keras deep learning model and a FAISS vector store powered by Google Gemini embeddings.",
+    tags: ["FastAPI", "Keras", "FAISS", "Gemini AI"],
+    github: "https://github.com/vipulofficial206/brain_doctor",
+    live: null,
+    icon: <Cpu className="w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    title: "Cricket Auction Simulator",
+    subtitle: "Multiplayer WebSocket Auction",
+    description: "A full-stack multiplayer cricket auction simulator where users create custom franchises, browse real Cricsheet IPL & Indian domestic player statistics, host private auction rooms, and compete in real-time WebSocket bidding with server-authoritative timers and post-auction team analytics.",
+    tags: ["Java", "WebSockets", "Full Stack", "Real-time"],
+    github: "https://github.com/vipulofficial206/cricket-auction-simulator",
+    live: null,
+    icon: <Layout className="w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    title: "Smart Virtual Classroom (Java)",
+    subtitle: "Spring Boot & React LMS",
+    description: "A full-stack Smart Virtual Classroom & Learning Management System built with Java 21, Spring Boot 3, Spring Security (JWT + BCrypt), Spring Data JPA, H2 / MySQL, and React + Vite + Tailwind CSS.",
+    tags: ["Java 21", "Spring Boot", "React", "MySQL"],
+    github: "https://github.com/vipulofficial206/virtual-classroom-using-java-backend-and-react",
+    live: null,
+    icon: <Database className="w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    title: "Sentinel VRU",
+    subtitle: "Edge-AI Traffic Safety",
+    description: "A Proactive Edge-AI System for Real-Time Pedestrian Safety and Traffic Collision Pre-Warning in Urban CCTV Networks.",
+    tags: ["Edge AI", "Computer Vision", "Python"],
+    github: "https://github.com/vipulofficial206/sentinel-vru",
+    live: null,
+    icon: <Cpu className="w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    title: "Smart Resume Screener",
+    subtitle: "Zero-Shot LLM Matcher",
+    description: "Smart Resume Screener is an AI-powered full-stack application that intelligently parses resumes, extracts candidate skills, and compares them against a provided job description. It utilizes a zero-shot LLM approach to generate a match score (out of 10) along with a detailed justification.",
+    tags: ["Python", "LLM", "NLP", "Full Stack"],
+    github: "https://github.com/vipulofficial206/Smart-Resume-Screener",
+    live: null,
+    icon: <Code2 className="w-6 h-6" />,
+    image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&q=80&w=800"
+  },
+  {
     title: "Carbon Intelligence Platform",
     subtitle: "AI Emissions Tracker",
     description: "An advanced, AI-powered platform for tracking, predicting, and optimizing carbon emissions across organizations and supply chains. Built to empower businesses to make data-driven sustainability decisions.",
@@ -87,7 +137,7 @@ export const PROJECTS = [
     description: "A comprehensive, real-time Virtual Classroom solution designed for seamless teacher-student interaction. This platform features live classes with WebRTC video, real-time attendance via QR codes, an interactive quiz system, automated analytics, and a robust notification engine.",
     tags: ["WebRTC", "React", "Node.js", "Socket.io"],
     github: "https://github.com/vipulofficial206/virtual_classroom",
-    live: null,
+    live: "https://virtual-classroom-pied.vercel.app",
     icon: <Layout className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800"
   },
@@ -117,7 +167,7 @@ export const PROJECTS = [
     description: "Ohm’s Law Circuit Builder is an interactive web application that allows users to construct simple electrical circuits and understand the relationship between voltage, current, and resistance. The system dynamically calculates circuit values using Ohm’s Law and provides real-time visualization.",
     tags: ["React", "Three.js", "TypeScript", "WebGL"],
     github: "https://github.com/vipulofficial206/Ohm-s-Law-Circuit-Builder",
-    live: null,
+    live: "https://ohm-s-law-circuit-builder.vercel.app",
     icon: <Cpu className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800"
   },
@@ -147,7 +197,7 @@ export const PROJECTS = [
     description: "Food Delivery App built using React provides users with a seamless interface to browse through restaurants, view menus, add items to the cart, and place orders. The app focuses on a user-friendly UI/UX with smooth navigation and responsiveness.",
     tags: ["React.js", "JavaScript", "Tailwind CSS"],
     github: "https://github.com/vipulofficial206/EAT-IT-Frontend",
-    live: null,
+    live: "https://eat-it-frontend.vercel.app",
     icon: <Layout className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
   },
@@ -157,7 +207,7 @@ export const PROJECTS = [
     description: "A responsive React + TypeScript web app that analyzes any GitHub profile. View user stats, explore repositories, and visualize daily commits — beautifully styled with ShadCN UI and powered by GitHub’s public API.",
     tags: ["GitHub API", "React", "Recharts", "Tailwind"],
     github: "https://github.com/vipulofficial206/GitHubProfileAnalyzer",
-    live: null,
+    live: "https://git-hubprofile-analyzer.vercel.app/",
     icon: <Github className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1605810230434-7631ac76ec81?auto=format&fit=crop&q=80&w=800"
   },
@@ -167,7 +217,7 @@ export const PROJECTS = [
     description: "A QR generator website which works on both laptop and mobile and easy to use with some cool animations and working module a download option to download the QR within seconds.",
     tags: ["React", "QR Code API", "JavaScript"],
     github: "https://github.com/vipulofficial206/QRGenerator",
-    live: null,
+    live: "https://vipulofficial206.github.io/QRGenerator/",
     icon: <Code2 className="w-6 h-6" />,
     image: "https://images.unsplash.com/photo-1533460004989-cef01064af7e?auto=format&fit=crop&q=80&w=800"
   }

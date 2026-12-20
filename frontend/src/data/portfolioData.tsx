@@ -143,9 +143,9 @@ export const PROJECTS = [
   },
   {
     title: "Plant Doctor",
-    subtitle: "AI Disease Detection",
-    description: "Plant Doctor is an AI-based plant disease detection and advisory system that identifies plant health issues from images using a Convolutional Neural Network (CNN).",
-    tags: ["Python", "TensorFlow", "CNN", "FastAPI"],
+    subtitle: "AI Disease Detection & Advisory",
+    description: "An AI-powered plant disease detection and advisory system that classifies plant health issues from leaf images using a TensorFlow/Keras Convolutional Neural Network (CNN). It pairs the vision model with a FAISS vector knowledge base and an interactive chatbot to deliver disease causes, treatment suggestions, and preventive care tips.",
+    tags: ["Python", "TensorFlow", "CNN", "FAISS"],
     github: "https://github.com/vipulofficial206/plant-doctor",
     live: null,
     icon: <Cpu className="w-6 h-6" />,

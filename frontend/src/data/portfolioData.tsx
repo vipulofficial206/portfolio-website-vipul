@@ -89,7 +89,7 @@ export const PROJECTS = [
     github: "https://github.com/vipulofficial206/Dataset-Intelligence-Agent",
     live: null,
     icon: <Cpu className="w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
   },
   {
     title: "Crickee",
@@ -139,7 +139,7 @@ export const PROJECTS = [
     github: "https://github.com/vipulofficial206/plant-doctor",
     live: null,
     icon: <Cpu className="w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&q=80&w=800"
   },
   {
     title: "Plant Doctor Frontend",
@@ -149,7 +149,7 @@ export const PROJECTS = [
     github: "https://github.com/vipulofficial206/plant-doctor-frontend",
     live: null,
     icon: <Layout className="w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&q=80&w=800"
   },
   {
     title: "Ohm’s Law Circuit Builder",
@@ -179,7 +179,7 @@ export const PROJECTS = [
     github: "https://github.com/vipulofficial206/Form_canvas",
     live: null,
     icon: <Layout className="w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&q=80&w=800"
   },
   {
     title: "EAT-IT Frontend",
@@ -189,7 +189,7 @@ export const PROJECTS = [
     github: "https://github.com/vipulofficial206/EAT-IT-Frontend",
     live: null,
     icon: <Layout className="w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=800"
   },
   {
     title: "GitHub Profile Analyzer",
@@ -209,7 +209,7 @@ export const PROJECTS = [
     github: "https://github.com/vipulofficial206/QRGenerator",
     live: null,
     icon: <Code2 className="w-6 h-6" />,
-    image: "https://images.unsplash.com/photo-1533460004989-cef01064af7e?auto=format&fit=crop&q=80&w=800"
+    image: "https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&q=80&w=800"
   }
 ];
 
